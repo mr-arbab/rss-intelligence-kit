@@ -1,0 +1,51 @@
+{
+  "evaluationDate": "2026-01-15",
+  "feeds": [
+    {
+      "title": "Synthetic Agent Weekly",
+      "url": "https://agents.example/",
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Teams trial local AI agents",
+          "url": "https://agents.example/local?utm_source=demo",
+          "published": "2026-01-10",
+          "summary": "A fictional report about startup teams trialling local AI agents."
+        },
+        {
+          "id": "a1",
+          "title": "Teams trial local AI agents",
+          "url": "https://agents.example/local",
+          "published": "2026-01-10",
+          "summary": "A fictional report about startup teams trialling local AI agents."
+        },
+        {
+          "id": "a2",
+          "title": "Benchmark study of agent memory",
+          "url": "https://agents.example/memory",
+          "published": "2026-01-14",
+          "summary": "A fictional research benchmark for LLM agent memory."
+        }
+      ]
+    },
+    {
+      "title": "Synthetic Builder Notes",
+      "url": "https://builders.example/",
+      "articles": [
+        {
+          "id": "b1",
+          "title": "Open source CLI for agent testing",
+          "url": "https://builders.example/cli",
+          "published": "2026-01-12",
+          "summary": "A fictional open source developer CLI used to test AI agents locally."
+        },
+        {
+          "id": "b2",
+          "title": "Undated note on newsletter growth",
+          "url": "https://builders.example/growth",
+          "summary": "A fictional marketing note."
+        }
+      ]
+    }
+  ]
+}

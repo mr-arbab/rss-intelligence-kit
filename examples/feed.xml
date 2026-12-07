@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Synthetic Agent Weekly</title>
+    <link>https://agents.example/</link>
+    <item>
+      <title>Teams trial local AI agents</title>
+      <link>https://agents.example/local?utm_source=demo</link>
+      <guid isPermaLink="false">a1</guid>
+      <pubDate>Sat, 10 Jan 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Example Author</dc:creator>
+      <category>AI</category>
+      <description><![CDATA[<p>A fictional report about <b>startup</b> teams trialling local AI agents.</p>]]></description>
+    </item>
+    <item>
+      <title>Research &amp; tooling notes</title>
+      <link>https://agents.example/notes</link>
+      <description>An undated, fictional note about developer tooling.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>RSS Intelligence Kit — PhynixClub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>RSS Intelligence Kit</h1>
+  <p>Turn information streams into actionable intelligence. · <a href="https://joinphynixclub.com" rel="noopener noreferrer">PhynixClub</a></p>
+  <p class="note">Everything runs in this page. Nothing is uploaded, fetched or stored.</p>
+</header>
+<main>
+  <section>
+    <h2>Input</h2>
+    <div class="row">
+      <button id="demo">Load synthetic demo</button>
+      <label>Import RSS / Atom / JSON <input id="files" type="file" multiple accept=".xml,.rss,.atom,.json"></label>
+    </div>
+    <label>Current feed data (XML or JSON)<textarea id="input" rows="12" spellcheck="false"></textarea></label>
+    <details>
+      <summary>Compare: earlier dataset</summary>
+      <label>Before (XML or JSON)<textarea id="before" rows="8" spellcheck="false"></textarea></label>
+    </details>
+    <div class="row">
+      <label>Evaluation date <input id="date" type="date"></label>
+      <label>Recent ≤ days <input id="recent" type="number" min="0" value="7"></label>
+      <label>Aging ≤ days <input id="aging" type="number" min="0" value="30"></label>
+    </div>
+    <details>
+      <summary>Opportunity radar settings</summary>
+      <label>Research interests (one per line: Name: keyword, keyword)<textarea id="interests" rows="4"></textarea></label>
+      <label>Categories (editable JSON)<textarea id="categories" rows="10" spellcheck="false"></textarea></label>
+    </details>
+    <div class="row"><button id="run" class="primary">Analyze</button><button id="compare">Compare before → current</button></div>
+  </section>
+  <section aria-live="polite">
+    <h2>Results</h2>
+    <p id="status">No analysis yet.</p>
+    <div class="row">
+      <button data-export="copy-md">Copy Markdown</button><button data-export="copy-json">Copy JSON</button>
+      <button data-export="md">Export Markdown</button><button data-export="json">Export JSON</button>
+    </div>
+    <div id="out"></div>
+  </section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

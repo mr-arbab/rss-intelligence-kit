@@ -1,0 +1,16 @@
+{
+  "id": "rss-intelligence-kit",
+  "name": "RSS Intelligence Kit",
+  "version": "0.1.0",
+  "organization": "PhynixClub",
+  "category": "information-intelligence",
+  "entry": "docs/core.mjs",
+  "schemaVersion": "1.0",
+  "operations": ["inspect", "analyze", "brief", "compare"],
+  "input": {
+    "inspect|analyze|brief": "XML string, JSON string, or {feeds:[{name?,content}|{id?,title?,url?,articles:[...]}], evaluationDate?, thresholds?:{recentDays,agingDays}, categories?:{name:[keyword]}, interests?:[string|{name,keywords}]}",
+    "compare": "{before, after, evaluationDate?, thresholds?, categories?, interests?}; each side may declare period:{start,end}"
+  },
+  "output": "{schemaVersion, moduleId, status: ok|partial|error, results (null on error), findings:[{severity,code,message}], assumptions, limitations}",
+  "references": "{articleId, sourceId, sourceTitle, guid, title, url, published, freshness}"
+}

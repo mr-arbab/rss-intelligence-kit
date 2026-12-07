@@ -1,0 +1,41 @@
+{
+  "evaluationDate": "2026-01-11",
+  "period": {
+    "start": "2026-01-05",
+    "end": "2026-01-11"
+  },
+  "feeds": [
+    {
+      "title": "Synthetic Agent Weekly",
+      "url": "https://agents.example/",
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Teams trial local AI agents",
+          "url": "https://agents.example/local?utm_source=demo",
+          "published": "2026-01-10",
+          "summary": "A fictional report about startup teams trialling local AI agents."
+        }
+      ]
+    },
+    {
+      "title": "Synthetic Builder Notes",
+      "url": "https://builders.example/",
+      "articles": [
+        {
+          "id": "b1",
+          "title": "Open source CLI for agent testing",
+          "url": "https://builders.example/cli",
+          "published": "2026-01-12",
+          "summary": "A fictional open source developer CLI used to test AI agents locally."
+        },
+        {
+          "id": "b2",
+          "title": "Undated note on newsletter growth",
+          "url": "https://builders.example/growth",
+          "summary": "A fictional marketing note."
+        }
+      ]
+    }
+  ]
+}

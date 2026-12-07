@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Synthetic Builder Notes</title>
+  <id>tag:builders.example,2026:feed</id>
+  <entry>
+    <title>Open source CLI for agent testing</title>
+    <id>tag:builders.example,2026:cli</id>
+    <link href="https://builders.example/cli"/>
+    <published>2026-01-12T08:00:00Z</published>
+    <summary>A fictional open source developer CLI used to test AI agents locally.</summary>
+  </entry>
+</feed>

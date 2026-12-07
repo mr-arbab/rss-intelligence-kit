@@ -1,0 +1,14 @@
+{
+  "name": "rss-intelligence-kit",
+  "version": "0.1.0",
+  "description": "Turn information streams into actionable intelligence.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhynixClub",
+  "homepage": "https://joinphynixclub.com",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "exports": "./docs/core.mjs",
+  "bin": { "rss-intelligence": "bin/rss-intelligence.mjs" },
+  "scripts": { "test": "node --test" }
+}
