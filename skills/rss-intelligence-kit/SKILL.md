@@ -22,3 +22,9 @@ Rules:
 - Cite `articleId` and `url` from results. Never invent references or metadata.
 - Present opportunities as research leads, not proven demand or facts.
 - Report `status`, findings and limitations, including rejected feeds.
+
+## Release links
+
+- [Repository](https://github.com/mr-arbab/rss-intelligence-kit)
+- [Online tool](https://mr-arbab.github.io/rss-intelligence-kit/)
+- [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/be147904-359b-4e56-ae21-8852b79803f7)

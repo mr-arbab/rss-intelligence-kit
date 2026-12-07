@@ -25,4 +25,9 @@ Add interests in the browser app, one per line: `Local agents: local, on-device`
 
 A topic appearing often in your feeds says something about your feeds. It does not show market demand or that a claim is true. Treat each lead as a question to check against primary sources.
 
-PhynixClub: https://joinphynixclub.com
+## Project links
+
+- [Repository](https://github.com/mr-arbab/rss-intelligence-kit)
+- [Online tool](https://mr-arbab.github.io/rss-intelligence-kit/)
+- [Agent Skill](https://github.com/mr-arbab/rss-intelligence-kit/blob/main/skills/rss-intelligence-kit/SKILL.md)
+- [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/be147904-359b-4e56-ae21-8852b79803f7)

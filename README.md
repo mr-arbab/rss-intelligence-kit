@@ -89,3 +89,10 @@ No network requests, tracking or storage. Feed content is rendered as text. Expo
 Supplied data only. No fact checking. Keyword rules miss synonyms and context. Scores are research leads, not evidence of demand, viability or correctness.
 
 MIT licensed.
+
+## Release links
+
+- [Repository](https://github.com/mr-arbab/rss-intelligence-kit)
+- [Online tool](https://mr-arbab.github.io/rss-intelligence-kit/)
+- [Agent Skill](https://github.com/mr-arbab/rss-intelligence-kit/blob/main/skills/rss-intelligence-kit/SKILL.md)
+- [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/be147904-359b-4e56-ae21-8852b79803f7)
